@@ -1,0 +1,64 @@
+id	name	native	lang	family	script	region	india
+afr_Latn	Afrikaans	Afrikaans	af	Indo-European	Latin	Africa	0
+amh_Ethi	Amharic	አማርኛ	am	Afro-Asiatic	Ethiopic	Africa	0
+arb_Arab	Arabic (MSA)	العربية الفصحى	ar	Afro-Asiatic	Arabic	Western Asia	0
+asm_Beng	Assamese	অসমীয়া	as	Indo-European	Bengali–Assamese	South Asia	1
+ben_Beng	Bengali	বাংলা	bn	Indo-European	Bengali–Assamese	South Asia	1
+bul_Cyrl	Bulgarian	Български	bg	Indo-European	Cyrillic	Europe	0
+mya_Mymr	Burmese	မြန်မာဘာသာ	my	Sino-Tibetan	Myanmar	Southeast Asia	0
+yue_Hant	Cantonese	粵語	yue-Hant	Sino-Tibetan	Han (Traditional)	East Asia	0
+cat_Latn	Catalan	Català	ca	Indo-European	Latin	Europe	0
+ces_Latn	Czech	Čeština	cs	Indo-European	Latin	Europe	0
+dan_Latn	Danish	Dansk	da	Indo-European	Latin	Europe	0
+nld_Latn	Dutch	Nederlands	nl	Indo-European	Latin	Europe	0
+eng_Latn	English	English	en	Indo-European	Latin	Global	1
+fin_Latn	Finnish	Suomi	fi	Uralic	Latin	Europe	0
+fra_Latn	French	Français	fr	Indo-European	Latin	Global	0
+kat_Geor	Georgian	ქართული	ka	Kartvelian	Georgian	Western Asia	0
+deu_Latn	German	Deutsch	de	Indo-European	Latin	Europe	0
+ell_Grek	Greek	Ελληνικά	el	Indo-European	Greek	Europe	0
+guj_Gujr	Gujarati	ગુજરાતી	gu	Indo-European	Gujarati	South Asia	1
+heb_Hebr	Hebrew	עברית	he	Afro-Asiatic	Hebrew	Western Asia	0
+hin_Deva	Hindi	हिन्दी	hi	Indo-European	Devanagari	South Asia	1
+hun_Latn	Hungarian	Magyar	hu	Uralic	Latin	Europe	0
+isl_Latn	Icelandic	Íslenska	is	Indo-European	Latin	Europe	0
+ind_Latn	Indonesian	Bahasa Indonesia	id	Austronesian	Latin	Southeast Asia	0
+ita_Latn	Italian	Italiano	it	Indo-European	Latin	Europe	0
+jpn_Jpan	Japanese	日本語	ja	Japonic	Japanese	East Asia	0
+kan_Knda	Kannada	ಕನ್ನಡ	kn	Dravidian	Kannada	South Asia	1
+kaz_Cyrl	Kazakh	Қазақша	kk-Cyrl	Turkic	Cyrillic	Central Asia	0
+khm_Khmr	Khmer	ភាសាខ្មែរ	km	Austroasiatic	Khmer	Southeast Asia	0
+kor_Hang	Korean	한국어	ko	Koreanic	Hangul	East Asia	0
+lao_Laoo	Lao	ລາວ	lo	Kra–Dai	Lao	Southeast Asia	0
+zsm_Latn	Malay	Bahasa Melayu	ms	Austronesian	Latin	Southeast Asia	0
+mal_Mlym	Malayalam	മലയാളം	ml	Dravidian	Malayalam	South Asia	1
+zho_Hans	Mandarin (Simplified)	普通话	zh-Hans	Sino-Tibetan	Han (Simplified)	East Asia	0
+zho_Hant	Mandarin (Traditional)	普通話	zh-Hant	Sino-Tibetan	Han (Traditional)	East Asia	0
+mar_Deva	Marathi	मराठी	mr	Indo-European	Devanagari	South Asia	1
+khk_Cyrl	Mongolian (Khalkha)	Монгол хэл	mn-Cyrl	Mongolic	Cyrillic	East Asia	0
+npi_Deva	Nepali	नेपाली	ne	Indo-European	Devanagari	South Asia	1
+nob_Latn	Norwegian Bokmål	Bokmål	nb	Indo-European	Latin	Europe	0
+ory_Orya	Odia	ଓଡ଼ିଆ	or	Indo-European	Odia	South Asia	1
+pes_Arab	Persian (Iranian)	فارسی	fa	Indo-European	Arabic	Western Asia	0
+pol_Latn	Polish	Polski	pl	Indo-European	Latin	Europe	0
+por_Latn	Portuguese	Português	pt	Indo-European	Latin	Global	0
+pan_Guru	Punjabi (Gurmukhi)	ਪੰਜਾਬੀ	pa-Guru	Indo-European	Gurmukhi	South Asia	1
+ron_Latn	Romanian	Română	ro	Indo-European	Latin	Europe	0
+rus_Cyrl	Russian	Русский	ru	Indo-European	Cyrillic	Eurasia	0
+san_Deva	Sanskrit	संस्कृतम्	sa	Indo-European	Devanagari	South Asia	1
+sin_Sinh	Sinhala	සිංහල	si	Indo-European	Sinhala	South Asia	0
+som_Latn	Somali	Soomaali	so	Afro-Asiatic	Latin	Africa	0
+spa_Latn	Spanish	Español	es	Indo-European	Latin	Global	0
+swh_Latn	Swahili	Kiswahili	sw	Niger–Congo	Latin	Africa	0
+swe_Latn	Swedish	Svenska	sv	Indo-European	Latin	Europe	0
+tgl_Latn	Tagalog	Tagalog	tl	Austronesian	Latin	Southeast Asia	0
+tam_Taml	Tamil	தமிழ்	ta	Dravidian	Tamil	South Asia	1
+tel_Telu	Telugu	తెలుగు	te	Dravidian	Telugu	South Asia	1
+tha_Thai	Thai	ไทย	th	Kra–Dai	Thai	Southeast Asia	0
+tur_Latn	Turkish	Türkçe	tr	Turkic	Latin	Western Asia	0
+ukr_Cyrl	Ukrainian	Українська	uk	Indo-European	Cyrillic	Europe	0
+urd_Arab	Urdu	اردو	ur	Indo-European	Arabic	South Asia	1
+vie_Latn	Vietnamese	Tiếng Việt	vi	Austroasiatic	Latin	Southeast Asia	0
+cym_Latn	Welsh	Cymraeg	cy	Indo-European	Latin	Europe	0
+yor_Latn	Yoruba	Yorùbá	yo	Niger–Congo	Latin	Africa	0
+zul_Latn	Zulu	isiZulu	zu	Niger–Congo	Latin	Africa	0
