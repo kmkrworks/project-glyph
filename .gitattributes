@@ -1,0 +1,4 @@
+# Keep benchmark artifacts byte-identical across platforms.
+src/generated/*.json text eol=lf
+public/benchmarks/*.json text eol=lf
+tests/fixtures/*.json text eol=lf

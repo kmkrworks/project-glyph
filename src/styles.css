@@ -91,7 +91,8 @@ code, .mono { font-family: var(--mono); }
 .hero-figure .field select { color: #e5d7ff; border: 1px solid #5a4975; background: #35274e; font-size: .75rem; height: 27px; }
 .hero-figure option { background: #35274e; color: #fff; }
 .hero-figure .select-wrap > svg { color: #d8c8f0; }
-.hero-figure-header .field.compact select { font-family: var(--mono); min-width: 122px; height: 28px; }
+.hero-figure-header .field.compact { flex: 0 0 122px; }
+.hero-figure-header .field.compact select { font-family: var(--mono); height: 28px; }
 .hero-chart { padding: 20px 25px 16px; background: repeating-linear-gradient(90deg, transparent 0px 46px, #3a315047 46px 47px); }
 .hero-row + .hero-row { margin-top: 14px; }
 .hero-row-label { display: flex; gap: 8px; min-height: 22px; align-items: center; margin-bottom: 6px; line-height: 1.3; }
@@ -312,5 +313,10 @@ td { color: var(--muted); } td strong { color: var(--text); }
   .findings, .india-grid { grid-template-columns: 1fr; }
   .evolution-panel, .simulator-panel, .india-grid { padding-inline: 12px; }
   .footer-inner p { flex: 0 0 100%; order: 4; }
+}
+@media (max-width: 360px) {
+  .stats-inner > .stats-source { gap: 5px; }
+  .stats-source > svg { display: none; }
+  .stats-source a { padding: 2px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
